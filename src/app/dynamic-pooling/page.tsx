@@ -122,9 +122,9 @@ export default function DynamicPoolingPage() {
         <div>
           <h2 className="text-2xl font-semibold mb-4">Current Pools</h2>
           <div className="grid gap-4">
-            {mockCurrentCabPools.map((pool, index) =>
-              renderPool(pool, `Pool #${index + 1}`)
-            )}
+            {mockCurrentCabPools.map((pool, index) => (
+              <div key={`current-pool-${index}`}>{renderPool(pool, `Pool #${index + 1}`)}</div>
+            ))}
           </div>
         </div>
 
@@ -137,9 +137,9 @@ export default function DynamicPoolingPage() {
           )}
           {result && (
             <div className="grid gap-4">
-              {result.optimizedCabPools.map((pool, index) =>
-                renderPool(pool, `Optimized Pool #${index + 1}`)
-              )}
+              {result.optimizedCabPools.map((pool, index) => (
+                <div key={`optimized-pool-${index}`}>{renderPool(pool, `Optimized Pool #${index + 1}`)}</div>
+              ))}
               <Card className="bg-blue-50 dark:bg-blue-950/50">
                 <CardHeader>
                   <CardTitle>Optimization Rationale</CardTitle>
