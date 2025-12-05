@@ -1,7 +1,8 @@
+"use client";
+
 import Link from "next/link";
 import {
   Bell,
-  Car,
   LayoutDashboard,
   Milestone,
   ShieldCheck,
